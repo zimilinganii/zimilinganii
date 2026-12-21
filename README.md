@@ -1,33 +1,71 @@
 <h1 align="center">Hi, I’m Zimi Lingani 👋</h1>
 
-<p align="center"><strong>Data Engineer / Data Scientist</strong> · Cape Town, South Africa</p>
-<p align="center">Just a guy who has a thing for data.</p>
+<p align="center">
+  <b>Data Engineer / Data Scientist</b> · Applied Maths, Statistics &amp; Data Science · Cape Town 🇿🇦
+</p>
 
-## About me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=500&amp;size=20&amp;duration=3500&amp;pause=1000&amp;color=38AC98&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Just%20a%20guy%20who%20has%20a%20thing%20for%20data.%3BFrom%20raw%20data%20to%20models%20that%20make%20sense.%3BBuilding%20dashboards%20I%20can%20back%20up%20with%20SQL.%3BGood%20data%20starts%20with%20good%20questions." alt="Just a guy who has a thing for data. From raw data to models that make sense. Building dashboards I can back up with SQL." />
+</p>
 
-My background is in applied maths, statistics and data science. I enjoy building data pipelines, modelling data for reporting, and checking that the numbers in a dashboard add up.
+---
 
-## What I’m building
+### 🧑‍💻 About Me
 
-- **[Chocolate Shipments Analytics](https://github.com/zimilinganii/chocolate-shipments-analytics):** A Power BI report with a shipment star schema. I spotted that cancelled orders were inflating order value, fixed the KPI, and checked the revised DAX against SQL Server.
-- **[Urban Mobility Data Warehouse](https://github.com/zimilinganii/Urban-Mobility-Data-Warehouse-Analytics-Platform):** A work in progress. I built a Python downloader for monthly NYC taxi Parquet files as the first step toward a SQL Server warehouse.
+I’m a **Data Engineer / Data Scientist** who enjoys figuring out how data fits together. I work with SQL and Python to move and validate data, model it for reporting, and build dashboards in Power BI.
 
-## Toolbox
+I like the detective work behind a number. In my chocolate shipments project, a revenue measure included cancelled orders. I corrected the rule, kept those shipments visible in the operational counts, and reconciled the revised DAX against SQL.
 
-**Data & analytics**
+> 💡 &nbsp;**Give me a messy dataset and a good question. I’m in.**
 
-<img src="https://img.shields.io/badge/Python-306998?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="26" align="absmiddle">&emsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" height="32" align="absmiddle">&nbsp;SQL Server&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="" height="32" align="absmiddle">&nbsp;Power BI&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg" alt="" height="32" align="absmiddle">&nbsp;Excel
+---
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="" height="32" align="absmiddle">&nbsp;R&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Sas_Logo.svg" alt="" height="32" align="absmiddle">&nbsp;SAS
+### 🎯 Currently
 
-**Developer tools**
+- 🔭 &nbsp;Building a [NYC taxi data pipeline](https://github.com/zimilinganii/Urban-Mobility-Data-Warehouse-Analytics-Platform), starting with monthly Parquet files and working towards a SQL Server warehouse.
+- 📊 &nbsp;Sharpening my dimensional modelling and Power BI skills with [Chocolate Shipments Analytics](https://github.com/zimilinganii/chocolate-shipments-analytics).
+- 🌱 &nbsp;Exploring **Microsoft Fabric and Databricks**.
+- ⚽ &nbsp;Big on football. **Manchester United** is my club.
+- 🐕 &nbsp;I love animals, especially dogs.
+- 📚 &nbsp;Off the laptop, I’m usually reading or looking for somewhere new to explore. I love travelling.
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="" height="32" align="absmiddle">&nbsp;VS Code&emsp; <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" height="26" align="absmiddle">&emsp; <img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" height="26" align="absmiddle">
+---
 
-**Currently exploring**
+### 🧰 My Digital Toolbox
 
-<img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/fabric/fabric.svg" alt="" height="32" align="absmiddle">&nbsp;Microsoft Fabric&emsp; <img src="https://img.shields.io/badge/Databricks-BD2920?style=flat-square&amp;logo=databricks&amp;logoColor=white" alt="Databricks" height="26" align="absmiddle">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,r,git,github,vscode&amp;perline=8" alt="Python, R, Git, GitHub and VS Code" />
+</p>
 
-**AI assistants**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" height="40" align="absmiddle">&nbsp;SQL Server&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="" height="40" align="absmiddle">&nbsp;Power BI&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg" alt="" height="40" align="absmiddle">&nbsp;Excel&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Sas_Logo.svg" alt="" height="40" align="absmiddle">&nbsp;SAS
+</p>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/ChatGPT_logo_Square.svg" alt="" height="32" align="absmiddle">&nbsp;ChatGPT&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" alt="" height="32" align="absmiddle">&nbsp;Claude
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/fabric/fabric.svg" alt="" height="40" align="absmiddle">&nbsp;Microsoft Fabric&emsp; <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="" height="40" align="absmiddle">&nbsp;Databricks
+</p>
+
+<p align="center">
+  <b>AI assistants</b>&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/ChatGPT_logo_Square.svg" alt="" height="40" align="absmiddle">&nbsp;ChatGPT&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" alt="" height="40" align="absmiddle">&nbsp;Claude
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zimilinganii&amp;hide_border=true&amp;bg_color=102534&amp;title_color=72E2CB&amp;icon_color=72E2CB&amp;text_color=E5F1F7&amp;show_icons=true" alt="GitHub stats" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=zimilinganii&amp;hide_border=true&amp;background=102534&amp;stroke=284554&amp;ring=72E2CB&amp;fire=72E2CB&amp;currStreakNum=E5F1F7&amp;sideNums=E5F1F7&amp;currStreakLabel=72E2CB&amp;sideLabels=E5F1F7&amp;dates=E5F1F7" alt="GitHub contribution streak" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimilinganii&amp;hide_border=true&amp;bg_color=102534&amp;title_color=72E2CB&amp;icon_color=72E2CB&amp;text_color=E5F1F7&amp;layout=compact" alt="Top languages across my public repositories" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=zimilinganii&amp;label=Profile%20views&amp;color=168675&amp;style=flat" alt="Profile views" />
+</p>
+
+<p align="center"><i>⭐ Thanks for stopping by. See what I’m building above.</i></p>
