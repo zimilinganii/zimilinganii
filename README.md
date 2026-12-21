@@ -34,19 +34,15 @@ I like the detective work behind a number. In my chocolate shipments project, a 
 ### 🧰 My Digital Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,git,github,vscode&amp;perline=8" alt="Python, R, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,r,git,github,vscode&amp;perline=8" alt="Python, R, Git, GitHub and VS Code" height="48" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" height="40" align="absmiddle">&nbsp;SQL Server&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="" height="40" align="absmiddle">&nbsp;Power BI&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg" alt="" height="40" align="absmiddle">&nbsp;Excel&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Sas_Logo.svg" alt="" height="40" align="absmiddle">&nbsp;SAS
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg" alt="Excel" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Sas_Logo.svg" alt="SAS" width="48" height="48" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/fabric/fabric.svg" alt="" height="40" align="absmiddle">&nbsp;Microsoft Fabric&emsp; <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="" height="40" align="absmiddle">&nbsp;Databricks
-</p>
-
-<p align="center">
-  <b>AI assistants</b>&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/ChatGPT_logo_Square.svg" alt="" height="40" align="absmiddle">&nbsp;ChatGPT&emsp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" alt="" height="40" align="absmiddle">&nbsp;Claude
+  <img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/fabric/fabric.svg" alt="Microsoft Fabric" width="48" height="48" />&ensp; <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/ChatGPT_logo_Square.svg" alt="ChatGPT" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" alt="Claude" width="48" height="48" />
 </p>
 
 ---
