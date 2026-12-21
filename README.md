@@ -58,8 +58,8 @@ I like the detective work behind a number. In my chocolate shipments project, a 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zimilinganii&amp;hide_border=true&amp;bg_color=102534&amp;title_color=72E2CB&amp;icon_color=72E2CB&amp;text_color=E5F1F7&amp;show_icons=true" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=zimilinganii&amp;hide_longest_streak=true&amp;card_width=330&amp;border_radius=0&amp;hide_border=true&amp;background=102534&amp;stroke=284554&amp;ring=72E2CB&amp;fire=72E2CB&amp;currStreakNum=E5F1F7&amp;sideNums=E5F1F7&amp;currStreakLabel=72E2CB&amp;sideLabels=E5F1F7&amp;dates=E5F1F7" alt="GitHub total contributions and current streak" height="170" />&#8288;<img src="https://raw.githubusercontent.com/zimilinganii/zimilinganii/main/assets/september-2026-streak.svg" alt="Longest Streak: 4 days, September 24–27, 2026" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zimilinganii&amp;hide_border=true&amp;bg_color=102534&amp;title_color=72E2CB&amp;icon_color=72E2CB&amp;text_color=E5F1F7&amp;show_icons=true" alt="GitHub stats" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=zimilinganii&amp;hide_longest_streak=true&amp;card_width=330&amp;border_radius=0&amp;hide_border=true&amp;background=102534&amp;stroke=284554&amp;ring=72E2CB&amp;fire=72E2CB&amp;currStreakNum=E5F1F7&amp;sideNums=E5F1F7&amp;currStreakLabel=72E2CB&amp;sideLabels=E5F1F7&amp;dates=E5F1F7" alt="GitHub total contributions and current streak" width="34%" />&#8288;<img src="https://raw.githubusercontent.com/zimilinganii/zimilinganii/main/assets/september-2026-streak.svg" alt="Longest Streak: 4 days, September 24–27, 2026" width="17%" />
 </p>
 
 
