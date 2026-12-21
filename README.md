@@ -59,10 +59,9 @@ I like the detective work behind a number. In my chocolate shipments project, a 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zimilinganii&amp;hide_border=true&amp;bg_color=102534&amp;title_color=72E2CB&amp;icon_color=72E2CB&amp;text_color=E5F1F7&amp;show_icons=true" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=zimilinganii&amp;hide_longest_streak=true&amp;hide_border=true&amp;background=102534&amp;stroke=284554&amp;ring=72E2CB&amp;fire=72E2CB&amp;currStreakNum=E5F1F7&amp;sideNums=E5F1F7&amp;currStreakLabel=72E2CB&amp;sideLabels=E5F1F7&amp;dates=E5F1F7" alt="GitHub total contributions and current streak" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=zimilinganii&amp;hide_longest_streak=true&amp;card_width=330&amp;border_radius=0&amp;hide_border=true&amp;background=102534&amp;stroke=284554&amp;ring=72E2CB&amp;fire=72E2CB&amp;currStreakNum=E5F1F7&amp;sideNums=E5F1F7&amp;currStreakLabel=72E2CB&amp;sideLabels=E5F1F7&amp;dates=E5F1F7" alt="GitHub total contributions and current streak" height="170" />&#8288;<img src="https://raw.githubusercontent.com/zimilinganii/zimilinganii/main/assets/september-2026-streak.svg" alt="Longest Streak: 4 days, September 24–27, 2026" height="170" />
 </p>
 
-<p align="center">🏆 <b>Longest streak in 2026: 4 days</b> · <a href="https://github.com/zimilinganii?tab=overview&amp;from=2026-09-01&amp;to=2026-09-30#contribution-activity">24–27 September 2026</a></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zimilinganii&amp;hide_border=true&amp;bg_color=102534&amp;title_color=72E2CB&amp;icon_color=72E2CB&amp;text_color=E5F1F7&amp;layout=compact" alt="Top languages across my public repositories" />
