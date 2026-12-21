@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="195" viewBox="0 0 165 195" role="img" aria-labelledby="title">
+  <title id="title">Longest Streak: 4 days, September 24 through 27, 2026</title>
+  <path fill="#102534" d="M0 0H160.5A4.5 4.5 0 0 1 165 4.5V190.5A4.5 4.5 0 0 1 160.5 195H0Z"/>
+  <path fill="none" stroke="#284554" d="M.5 28V170"/>
+  <g text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif">
+    <text x="82.5" y="80" fill="#E5F1F7" font-size="28" font-weight="700">4</text>
+    <text x="82.5" y="116" fill="#E5F1F7" font-size="14">Longest Streak</text>
+    <text x="82.5" y="146" fill="#E5F1F7" font-size="12">Sep 24 – Sep 27, 2026</text>
+  </g>
+</svg>
