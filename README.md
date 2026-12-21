@@ -14,7 +14,6 @@
 
 I’m a **Data Engineer / Data Scientist** who enjoys figuring out how data fits together. I work with SQL and Python to move and validate data, model it for reporting, and build dashboards in Power BI.
 
-I like the detective work behind a number. In my chocolate shipments project, a revenue measure included cancelled orders. I corrected the rule, kept those shipments visible in the operational counts, and reconciled the revised DAX against SQL.
 
 > 💡 &nbsp;**Give me a messy dataset and a good question. I’m in.**
 
