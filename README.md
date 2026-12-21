@@ -34,15 +34,23 @@ I like the detective work behind a number. In my chocolate shipments project, a 
 ### 🧰 My Digital Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,git,github,vscode&amp;perline=8" alt="Python, R, Git, GitHub and VS Code" height="48" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48" height="48" />&ensp;
+  <img src="https://skillicons.dev/icons?i=r" alt="R" width="48" height="48" />&ensp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="48" height="48" />&ensp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="48" height="48" />&ensp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg" alt="Excel" width="48" height="48" />&ensp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Sas_Logo.svg" alt="SAS" width="48" height="48" />&ensp;
+  <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" width="48" height="48" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg" alt="Excel" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Sas_Logo.svg" alt="SAS" width="48" height="48" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/fabric/fabric.svg" alt="Microsoft Fabric" width="48" height="48" />&ensp; <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/ChatGPT_logo_Square.svg" alt="ChatGPT" width="48" height="48" />&ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" alt="Claude" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/fabric/fabric.svg" alt="Microsoft Fabric" width="48" height="48" />&ensp;
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="48" height="48" />&ensp;
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" />&ensp;
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="48" height="48" />&ensp;
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48" height="48" />&ensp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/ChatGPT_logo_Square.svg" alt="ChatGPT" width="48" height="48" />&ensp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" alt="Claude" width="48" height="48" />
 </p>
 
 ---
