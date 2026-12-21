@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I’m Zimi Lingani 👋</h1>
 
 <p align="center">
-  <b>Data Engineer / Data Scientist</b> · Applied Maths, Statistics &amp; Data Science · Cape Town 🇿🇦
+  <b>Data Engineer / Data Scientist · Applied Maths, Statistics &amp; Data Science · Cape Town 🇿🇦</b>
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@ I like the detective work behind a number. In my chocolate shipments project, a 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zimilinganii&amp;hide_border=true&amp;bg_color=102534&amp;title_color=72E2CB&amp;icon_color=72E2CB&amp;text_color=E5F1F7&amp;show_icons=true" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=zimilinganii&amp;hide_border=true&amp;background=102534&amp;stroke=284554&amp;ring=72E2CB&amp;fire=72E2CB&amp;currStreakNum=E5F1F7&amp;sideNums=E5F1F7&amp;currStreakLabel=72E2CB&amp;sideLabels=E5F1F7&amp;dates=E5F1F7" alt="GitHub contribution streak" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=zimilinganii&amp;starting_year=2026&amp;hide_border=true&amp;background=102534&amp;stroke=284554&amp;ring=72E2CB&amp;fire=72E2CB&amp;currStreakNum=E5F1F7&amp;sideNums=E5F1F7&amp;currStreakLabel=72E2CB&amp;sideLabels=E5F1F7&amp;dates=E5F1F7" alt="GitHub contribution streak from 2026 onwards" height="170" />
 </p>
 
 <p align="center">
